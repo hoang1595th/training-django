@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+*.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# VS Code
+.vscode/
+
+# Django
+db.sqlite3
+*.sqlite3
+
+# Migrations (không nên ignore toàn bộ migrations, chỉ ignore file pyc)
+**/migrations/*.pyc
+**/migrations/__pycache__/
+
+# Logs
+*.log
+
+# Media & Static (nếu không muốn lưu file upload lên git)
+media/
+staticfiles/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Env files
+.env
+.env.*
+
+# Docker
+*.pid
+*.seed
+*.pid.lock
+
+# MacOS
+.DS_Store
